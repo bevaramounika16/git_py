@@ -1,5 +1,4 @@
-s=input("enter a string :" \
-"")
+s=input("enter a string : ")
 result=""
 for i in s:
     result=i+result
